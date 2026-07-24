@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserve a Table | The Spice Garden — Bengaluru</title>
+<meta name="description" content="Book your table at The Spice Garden online in under two minutes. Choose your date, time, seating preference, and let us know your occasion.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.thespicegarden.in/reservation.html">
+<meta property="og:title" content="Reserve a Table | The Spice Garden">
+<meta property="og:description" content="Book online in under two minutes — family dinners, celebrations, and corporate groups welcome.">
+<meta property="og:image" content="https://www.thespicegarden.in/images/og-cover.jpg">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Mulish:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div id="loading-screen"><span class="loader-mark">The Spice Garden</span><div class="loader-line"></div></div>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Spice Garden<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta-group">
+      <button class="dark-toggle" aria-label="Toggle dark mode">☾</button>
+      <a href="reservation.html" class="btn btn-primary btn-sm">Book a Table</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow">Reservations</span>
+      <h1>Book your table in under two minutes</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Reservations</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container reservation-wrap">
+
+      <div>
+        <div class="reservation-note">
+          <span class="icon-mark">ℹ️</span>
+          <p style="margin:0;">Reservations are held for 15 minutes past the booking time. For parties larger than 10 guests, please call us directly at <strong>+91 98450 33221</strong> for group arrangements.</p>
+        </div>
+
+        <form class="reservation-form" id="reservation-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="res-name">Full Name</label>
+              <input type="text" id="res-name" name="name" placeholder="Your full name" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="res-mobile">Mobile Number</label>
+              <input type="tel" id="res-mobile" name="mobile" placeholder="10-digit mobile number" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group full">
+              <label for="res-email">Email Address</label>
+              <input type="email" id="res-email" name="email" placeholder="you@example.com" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="date" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="res-time">Time</label>
+              <select id="res-time" name="time" required>
+                <option value="">Select time</option>
+                <option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option>
+                <option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="res-guests">Number of Guests</label>
+              <select id="res-guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
+                <option>5 Guests</option><option>6 Guests</option><option>7-10 Guests</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="res-occasion">Occasion (Optional)</label>
+              <select id="res-occasion" name="occasion">
+                <option value="">No specific occasion</option>
+                <option>Birthday</option><option>Anniversary</option><option>Business Dinner</option>
+                <option>Family Get-together</option><option>Date Night</option><option>Other Celebration</option>
+              </select>
+            </div>
+            <div class="form-group full" id="seat-group">
+              <label>Seating Preference</label>
+              <div class="seat-options">
+                <div class="seat-option"><input type="radio" name="seating" id="seat-indoor" value="Indoor"><label for="seat-indoor">Indoor</label></div>
+                <div class="seat-option"><input type="radio" name="seating" id="seat-outdoor" value="Outdoor Garden"><label for="seat-outdoor">Outdoor Garden</label></div>
+                <div class="seat-option"><input type="radio" name="seating" id="seat-private" value="Private Dining"><label for="seat-private">Private Dining</label></div>
+                <div class="seat-option"><input type="radio" name="seating" id="seat-nopref" value="No Preference"><label for="seat-nopref">No Preference</label></div>
+              </div>
+              <span class="form-error" style="display:block;">Please choose a seating preference.</span>
+            </div>
+            <div class="form-group full">
+              <label for="res-instructions">Special Instructions (Optional)</label>
+              <textarea id="res-instructions" name="instructions" placeholder="Allergies, decorations, cake arrangements, wheelchair access, etc."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block mt-6">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div>
+        <div class="reservation-info-card">
+          <h3>Visit Us</h3>
+          <div class="info-row"><span class="icon-mark">📍</span><div><strong>Address</strong><p>45, Residency Road, Bengaluru, Karnataka 560025</p></div></div>
+          <div class="info-row"><span class="icon-mark">🕐</span><div><strong>Hours</strong><p>Lunch: 11:30 AM – 3:30 PM<br>Dinner: 7:00 PM – 11:00 PM, all days</p></div></div>
+          <div class="info-row"><span class="icon-mark">📞</span><div><strong>Phone</strong><p><a href="tel:+919845033221">+91 98450 33221</a></p></div></div>
+          <div class="info-row"><span class="icon-mark">✉️</span><div><strong>Email</strong><p><a href="mailto:hello@thespicegarden.in">hello@thespicegarden.in</a></p></div></div>
+          <div class="info-row"><span class="icon-mark">👥</span><div><strong>Groups of 10+</strong><p>Please call us directly for large group and event bookings.</p></div></div>
+        </div>
+        <div class="map-frame mt-6">
+          <iframe src="https://www.google.com/maps?q=Residency+Road,Bengaluru&output=embed" loading="lazy" title="The Spice Garden location map" allowfullscreen></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Reservation success modal -->
+<div class="modal-overlay" id="reservation-success">
+  <div class="modal-card">
+    <div class="modal-icon">✓</div>
+    <h3>Reservation Received!</h3>
+    <p class="modal-summary mt-4">Your table request has been submitted.</p>
+    <p class="mt-4" style="font-size:var(--fs-200);">Our team will call you shortly to confirm the details. Thank you for choosing The Spice Garden.</p>
+    <button class="btn btn-primary modal-close">Done</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" style="color:#fff;">Spice Garden<span>.</span></a>
+      <p>Authentic Indian, Chinese &amp; Continental dining on Residency Road, Bengaluru, since 2012.</p>
+      <div class="footer-social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">x</a></div>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="events.html">Events &amp; Catering</a></li></ul></div>
+    <div><h4>Guest Info</h4><ul><li><a href="reservation.html">Reservations</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div>
+      <h4>Newsletter</h4>
+      <p style="color:var(--color-dark-text-soft); margin-bottom: var(--sp-4);">Weekly specials, straight to your inbox.</p>
+      <form class="newsletter-form"><input type="email" placeholder="Your email" aria-label="Email for newsletter" required><button type="submit" class="btn btn-turmeric btn-sm">Join</button></form>
+      <p class="newsletter-msg" style="font-size:var(--fs-100); margin-top:var(--sp-2);"></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 The Spice Garden. All rights reserved.</span>
+    <div class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <a href="https://wa.me/919845033221" class="fab fab-whatsapp" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">☏</a>
+  <a href="tel:+919845033221" class="fab fab-call" aria-label="Call The Spice Garden">☎</a>
+</div>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>

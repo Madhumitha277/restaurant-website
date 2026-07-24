@@ -1,0 +1,97 @@
+/* ==========================================================================
+   THE SPICE GARDEN — DESIGN TOKENS
+   Design language: "The Spice Trail" — a warm, fine-dining palette drawn
+   directly from the spice rack: turmeric gold, chilli red, cardamom green
+   and roasted tamarind-black, scattered through the layout the way whole
+   spices scatter across a tasting plate.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: Spice Palette ---- */
+  --color-tamarind: #241407;       /* roasted tamarind-black — primary text / dark surfaces */
+  --color-tamarind-soft: #4d3c2c;  /* softened for secondary text on light backgrounds */
+  --color-ivory: #faf3e3;          /* warm ivory — base background */
+  --color-ivory-dim: #f2e6cb;      /* deeper ivory for section bands */
+  --color-turmeric: #d68a1d;       /* turmeric gold — primary accent / CTAs */
+  --color-turmeric-dark: #a86a12;  /* pressed / hover state */
+  --color-chilli: #a62b21;         /* chilli red — signature accent, badges, offers */
+  --color-chilli-dark: #7d1f18;
+  --color-cardamom: #4b5a3a;       /* cardamom green — veg badges, fresh accents */
+  --color-cardamom-dark: #374229;
+  --color-cream: #fffaf0;
+  --color-line: rgba(36, 20, 7, 0.14);
+  --color-line-dark: rgba(250, 243, 227, 0.16);
+
+  --color-dark-bg: #1c130a;
+  --color-dark-bg-alt: #241a0e;
+  --color-dark-text: #f4ebd8;
+  --color-dark-text-soft: #cdbfa4;
+
+  /* ---- Typography ---- */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Mulish', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', 'Courier New', monospace;
+
+  --fs-100: 0.75rem;
+  --fs-200: 0.875rem;
+  --fs-300: 1rem;
+  --fs-400: 1.125rem;
+  --fs-500: 1.375rem;
+  --fs-600: 1.75rem;
+  --fs-700: 2.5rem;
+  --fs-800: 3.25rem;
+  --fs-900: 4.75rem;
+
+  /* ---- Spacing scale ---- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --sp-9: 6.5rem;
+  --sp-10: 9rem;
+
+  /* ---- Radius & shadow ---- */
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --shadow-soft: 0 10px 30px -12px rgba(36, 20, 7, 0.28);
+  --shadow-elev: 0 26px 60px -18px rgba(36, 20, 7, 0.38);
+  --shadow-glass: 0 8px 32px 0 rgba(36, 20, 7, 0.2);
+
+  /* ---- Glassmorphism ---- */
+  --glass-bg: rgba(255, 250, 240, 0.62);
+  --glass-bg-dark: rgba(28, 19, 10, 0.58);
+  --glass-border: rgba(255, 250, 240, 0.35);
+  --glass-blur: blur(16px);
+
+  /* ---- Gradients ---- */
+  --grad-turmeric: linear-gradient(135deg, #eab24a 0%, #d68a1d 55%, #a86a12 100%);
+  --grad-chilli: linear-gradient(135deg, #c8493a 0%, #a62b21 60%, #6e1a14 100%);
+  --grad-hero-scrim: linear-gradient(180deg, rgba(28,19,10,0.1) 0%, rgba(28,19,10,0.85) 100%);
+  --grad-cardamom: linear-gradient(135deg, #6b7d55 0%, #4b5a3a 100%);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 380ms;
+  --dur-slow: 640ms;
+
+  /* ---- Layout ---- */
+  --max-width: 1260px;
+  --nav-height: 84px;
+}
+
+body.dark-mode {
+  --color-ivory: #1c130a;
+  --color-ivory-dim: #241a0e;
+  --color-tamarind: #f4ebd8;
+  --color-tamarind-soft: #cdbfa4;
+  --color-cream: #241a0e;
+  --color-line: rgba(244, 235, 216, 0.14);
+  --glass-bg: rgba(36, 26, 14, 0.58);
+  --glass-border: rgba(244, 235, 216, 0.12);
+}

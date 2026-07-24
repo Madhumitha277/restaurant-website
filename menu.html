@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | The Spice Garden — Indian, Chinese &amp; Continental Cuisine</title>
+<meta name="description" content="Browse the full menu at The Spice Garden, Bengaluru — starters, soups, main course, biryani, pizza, pasta, desserts and beverages. Filter by category or search by dish.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.thespicegarden.in/menu.html">
+<meta property="og:title" content="Menu | The Spice Garden">
+<meta property="og:description" content="Indian, Chinese and Continental dishes crafted fresh, every day.">
+<meta property="og:image" content="https://www.thespicegarden.in/images/og-cover.jpg">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Mulish:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div id="loading-screen"><span class="loader-mark">The Spice Garden</span><div class="loader-line"></div></div>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">Spice Garden<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta-group">
+      <button class="dark-toggle" aria-label="Toggle dark mode">☾</button>
+      <a href="reservation.html" class="btn btn-primary btn-sm">Book a Table</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-header">
+    <div class="container">
+      <span class="eyebrow">Our Menu</span>
+      <h1>Eight courses, three cuisines, one kitchen</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Menu</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="menu-toolbar">
+        <div class="menu-search">
+          <span class="icon-mark" style="background:none; width:auto; height:auto; color:var(--color-tamarind-soft);">🔍</span>
+          <input type="text" placeholder="Search dishes (e.g. paneer, biryani, pasta)" aria-label="Search menu">
+        </div>
+        <div class="menu-filters">
+          <button class="menu-filter-btn active" data-filter="all">All</button>
+          <button class="menu-filter-btn" data-filter="starters">Starters</button>
+          <button class="menu-filter-btn" data-filter="soups">Soups</button>
+          <button class="menu-filter-btn" data-filter="main-course">Main Course</button>
+          <button class="menu-filter-btn" data-filter="biryani">Biryani</button>
+          <button class="menu-filter-btn" data-filter="pizza">Pizza</button>
+          <button class="menu-filter-btn" data-filter="pasta">Pasta</button>
+          <button class="menu-filter-btn" data-filter="desserts">Desserts</button>
+          <button class="menu-filter-btn" data-filter="beverages">Beverages</button>
+        </div>
+      </div>
+
+      <p class="menu-empty">No dishes match your search — try a different keyword or filter.</p>
+
+      <!-- STARTERS -->
+      <div data-menu-category="starters">
+        <div class="menu-category-title"><h3>Starters</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Paneer Tikka" data-desc="char-grilled cottage cheese kashmiri chilli yogurt">
+            <div class="dish-media"><img src="images/dish-paneer-tikka.jpg" alt="Paneer Tikka" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Paneer Tikka</h4><span class="dish-price">₹340</span></div><p class="dish-desc">Char-grilled cottage cheese marinated in Kashmiri chilli and yogurt.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Chicken 65" data-desc="crisp fried chicken curry leaf chilli tempering">
+            <div class="dish-media"><img src="images/dish-chicken-65.jpg" alt="Chicken 65" loading="lazy" width="500" height="375"><span class="badge badge-popular">Popular</span><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Chicken 65</h4><span class="dish-price">₹380</span></div><p class="dish-desc">Crisp-fried chicken tossed in curry leaf and chilli tempering.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="on">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Crispy Corn Chilli" data-desc="wok tossed corn indo chinese sweet spicy">
+            <div class="dish-media"><img src="images/dish-corn-chilli.jpg" alt="Crispy Corn Chilli" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Crispy Corn Chilli</h4><span class="dish-price">₹300</span></div><p class="dish-desc">Wok-tossed baby corn in a sweet-spicy Indo-Chinese glaze.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Tandoori Prawns" data-desc="jumbo prawns tandoor char smoked">
+            <div class="dish-media"><img src="images/dish-tandoori-prawns.jpg" alt="Tandoori Prawns" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Tandoori Prawns</h4><span class="dish-price">₹520</span></div><p class="dish-desc">Jumbo prawns marinated in spiced yogurt, finished in the tandoor.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- SOUPS -->
+      <div data-menu-category="soups">
+        <div class="menu-category-title"><h3>Soups</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Sweet Corn Soup" data-desc="classic indo chinese comfort soup">
+            <div class="dish-media"><img src="images/dish-corn-soup.jpg" alt="Sweet Corn Soup" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Sweet Corn Soup</h4><span class="dish-price">₹190</span></div><p class="dish-desc">A comforting Indo-Chinese classic, veg or chicken.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Hot and Sour Soup" data-desc="spicy tangy vegetable soup">
+            <div class="dish-media"><img src="images/dish-hot-sour-soup.jpg" alt="Hot and Sour Soup" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Hot &amp; Sour Soup</h4><span class="dish-price">₹210</span></div><p class="dish-desc">A tangy, peppery broth loaded with fresh vegetables.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Cream of Mushroom Soup" data-desc="continental mushroom soup cream">
+            <div class="dish-media"><img src="images/dish-mushroom-soup.jpg" alt="Cream of Mushroom Soup" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Cream of Mushroom Soup</h4><span class="dish-price">₹230</span></div><p class="dish-desc">A silky Continental classic finished with fresh cream and thyme.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- MAIN COURSE -->
+      <div data-menu-category="main-course">
+        <div class="menu-category-title"><h3>Main Course</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Butter Chicken" data-desc="tandoor chicken tomato butter gravy">
+            <div class="dish-media"><img src="images/dish-butter-chicken.jpg" alt="Butter Chicken" loading="lazy" width="500" height="375"><span class="badge badge-popular">Popular</span><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Butter Chicken</h4><span class="dish-price">₹420</span></div><p class="dish-desc">Tandoor-roasted chicken in a velvety tomato-butter gravy.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Paneer Butter Masala" data-desc="cottage cheese creamy tomato gravy">
+            <div class="dish-media"><img src="images/dish-paneer-butter-masala.jpg" alt="Paneer Butter Masala" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Paneer Butter Masala</h4><span class="dish-price">₹360</span></div><p class="dish-desc">Fresh cottage cheese simmered in a rich, creamy tomato gravy.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Kung Pao Chicken" data-desc="wok tossed chicken peanuts szechuan">
+            <div class="dish-media"><img src="images/dish-kung-pao.jpg" alt="Kung Pao Chicken" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Kung Pao Chicken</h4><span class="dish-price">₹410</span></div><p class="dish-desc">Wok-tossed chicken with roasted peanuts in a Szechuan chilli sauce.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="on">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Grilled Fish Steak" data-desc="continental fish steak lemon butter">
+            <div class="dish-media"><img src="images/dish-grilled-fish.jpg" alt="Grilled Fish Steak" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Grilled Fish Steak</h4><span class="dish-price">₹480</span></div><p class="dish-desc">Pan-seared fish fillet in a lemon-butter sauce with grilled vegetables.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- BIRYANI -->
+      <div data-menu-category="biryani">
+        <div class="menu-category-title"><h3>Biryani</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Hyderabadi Biryani" data-desc="mutton basmati layered saffron">
+            <div class="dish-media"><img src="images/dish-hyderabadi-biryani.jpg" alt="Hyderabadi Biryani" loading="lazy" width="500" height="375"><span class="badge badge-popular">Popular</span><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Hyderabadi Biryani</h4><span class="dish-price">₹460</span></div><p class="dish-desc">Slow-cooked basmati layered with tender mutton and saffron.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="on">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Chicken Dum Biryani" data-desc="chicken basmati dum cooked">
+            <div class="dish-media"><img src="images/dish-chicken-biryani.jpg" alt="Chicken Dum Biryani" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Chicken Dum Biryani</h4><span class="dish-price">₹400</span></div><p class="dish-desc">Fragrant basmati and chicken, sealed and slow-cooked in the dum style.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Vegetable Biryani" data-desc="mixed vegetable basmati biryani">
+            <div class="dish-media"><img src="images/dish-veg-biryani.jpg" alt="Vegetable Biryani" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Vegetable Biryani</h4><span class="dish-price">₹340</span></div><p class="dish-desc">Garden-fresh vegetables layered with fragrant basmati and whole spices.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PIZZA -->
+      <div data-menu-category="pizza">
+        <div class="menu-category-title"><h3>Pizza</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Margherita Pizza" data-desc="classic tomato mozzarella basil">
+            <div class="dish-media"><img src="images/dish-margherita.jpg" alt="Margherita Pizza" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Margherita Pizza</h4><span class="dish-price">₹360</span></div><p class="dish-desc">Classic tomato, mozzarella, and fresh basil on a wood-fired base.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Tandoori Paneer Pizza" data-desc="indo fusion pizza paneer tikka">
+            <div class="dish-media"><img src="images/dish-tandoori-pizza.jpg" alt="Tandoori Paneer Pizza" loading="lazy" width="500" height="375"><span class="badge badge-popular">Popular</span><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Tandoori Paneer Pizza</h4><span class="dish-price">₹410</span></div><p class="dish-desc">An Indo-fusion favourite topped with tandoori paneer tikka and onions.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Chicken Pepperoni Pizza" data-desc="chicken pepperoni mozzarella pizza">
+            <div class="dish-media"><img src="images/dish-pepperoni-pizza.jpg" alt="Chicken Pepperoni Pizza" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Chicken Pepperoni Pizza</h4><span class="dish-price">₹450</span></div><p class="dish-desc">Chicken pepperoni and mozzarella over a herbed tomato base.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PASTA -->
+      <div data-menu-category="pasta">
+        <div class="menu-category-title"><h3>Pasta</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Penne Arrabbiata" data-desc="spicy tomato basil pasta">
+            <div class="dish-media"><img src="images/dish-arrabbiata.jpg" alt="Penne Arrabbiata" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Penne Arrabbiata</h4><span class="dish-price">₹340</span></div><p class="dish-desc">Penne in a spicy tomato and basil sauce with a touch of garlic.</p><div class="dish-meta"><span class="spice-level"><span class="on">🌶</span><span class="on">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Chicken Alfredo" data-desc="creamy fettuccine chicken parmesan">
+            <div class="dish-media"><img src="images/dish-alfredo.jpg" alt="Chicken Alfredo" loading="lazy" width="500" height="375"><span class="veg-mark nonveg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Chicken Alfredo</h4><span class="dish-price">₹420</span></div><p class="dish-desc">Fettuccine in a creamy parmesan sauce with grilled chicken.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-nonveg">Non-Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div data-menu-category="desserts">
+        <div class="menu-category-title"><h3>Desserts</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Gulab Jamun" data-desc="fried milk dumplings sugar syrup">
+            <div class="dish-media"><img src="images/dish-gulab-jamun.jpg" alt="Gulab Jamun" loading="lazy" width="500" height="375"><span class="badge badge-popular">Popular</span><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Gulab Jamun</h4><span class="dish-price">₹150</span></div><p class="dish-desc">Warm milk dumplings soaked in rose-scented sugar syrup.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Chocolate Lava Cake" data-desc="molten chocolate cake vanilla ice cream">
+            <div class="dish-media"><img src="images/dish-lava-cake.jpg" alt="Chocolate Lava Cake" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Chocolate Lava Cake</h4><span class="dish-price">₹220</span></div><p class="dish-desc">Warm molten chocolate cake served with vanilla ice cream.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- BEVERAGES -->
+      <div data-menu-category="beverages">
+        <div class="menu-category-title"><h3>Beverages</h3></div>
+        <div class="dish-grid">
+          <article class="dish-card" data-name="Masala Chai" data-desc="spiced indian tea">
+            <div class="dish-media"><img src="images/dish-masala-chai.jpg" alt="Masala Chai" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Masala Chai</h4><span class="dish-price">₹90</span></div><p class="dish-desc">Freshly brewed spiced tea, simmered with milk.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+          <article class="dish-card" data-name="Fresh Lime Soda" data-desc="lime soda sweet salted">
+            <div class="dish-media"><img src="images/dish-lime-soda.jpg" alt="Fresh Lime Soda" loading="lazy" width="500" height="375"><span class="veg-mark veg"></span></div>
+            <div class="dish-body"><div class="flex-between"><h4>Fresh Lime Soda</h4><span class="dish-price">₹120</span></div><p class="dish-desc">Chilled lime soda, sweet or salted, made fresh to order.</p><div class="dish-meta"><span class="spice-level"><span class="off">🌶</span><span class="off">🌶</span><span class="off">🌶</span></span><span class="badge badge-veg">Veg</span></div></div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="cta-banner" data-reveal="scale">
+        <h2>Ready to taste the menu?</h2>
+        <p>Reserve your table now and let our kitchen bring this menu to life for you.</p>
+        <div class="cta-actions"><a href="reservation.html" class="btn btn-primary btn-lg">Book a Table</a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" style="color:#fff;">Spice Garden<span>.</span></a>
+      <p>Authentic Indian, Chinese &amp; Continental dining on Residency Road, Bengaluru, since 2012.</p>
+      <div class="footer-social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">x</a></div>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="events.html">Events &amp; Catering</a></li></ul></div>
+    <div><h4>Guest Info</h4><ul><li><a href="reservation.html">Reservations</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div>
+      <h4>Newsletter</h4>
+      <p style="color:var(--color-dark-text-soft); margin-bottom: var(--sp-4);">Weekly specials, straight to your inbox.</p>
+      <form class="newsletter-form"><input type="email" placeholder="Your email" aria-label="Email for newsletter" required><button type="submit" class="btn btn-turmeric btn-sm">Join</button></form>
+      <p class="newsletter-msg" style="font-size:var(--fs-100); margin-top:var(--sp-2);"></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 The Spice Garden. All rights reserved.</span>
+    <div class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <a href="https://wa.me/919845033221" class="fab fab-whatsapp" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">☏</a>
+  <a href="tel:+919845033221" class="fab fab-call" aria-label="Call The Spice Garden">☎</a>
+</div>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
